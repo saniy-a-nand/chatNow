@@ -12,6 +12,7 @@ if (document.getElementById('chat-message')) {
 
     messageForm.addEventListener('submit', function (e) {
         e.preventDefault();
+        console.log('Message form submitted!!')
         const message = messageInput.value.trim();
 
         if (message) {
@@ -45,7 +46,7 @@ if (document.getElementById('chat-message')) {
         const messageElement = document.createElement('div');
         messageElement.classList.add('chat-message');
 
-        if (data.nickname === nickname) {
+        if (data.nickname == nickname) {
             messageElement.classList.add("my-message");
         } else {
             messageElement.classList.add("other-message");
